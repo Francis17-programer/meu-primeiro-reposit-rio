@@ -1,2 +1,12 @@
 meu primeiro projeto 
 Este é meu primeiro projeto no git 
+
+
+real maior=0 
+se(b>maior) {
+    maior=b
+} se(c>maior) {
+    maior=c 
+}
+escreva("maior:",maior)
+
